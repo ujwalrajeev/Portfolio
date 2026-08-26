@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+:root {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+body {
+  margin: 0;
+  background: #111;
+}

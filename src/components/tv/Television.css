@@ -1,0 +1,504 @@
+.tv-stage {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+.background-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.tv-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: -1;
+}
+
+/* ------------------------------------ TV Body ------------------------------------ */
+
+.tv-body {
+  background: linear-gradient(145deg, #788b5d, #353c25);
+  border-radius: 40px;
+  border: 8px solid #262c1b;
+  box-shadow:
+    25px 35px 90px rgba(0, 0, 0, 0.85),
+    0 0 40px rgba(255, 220, 120, 0.08),
+    inset 8px 8px 25px rgba(255, 255, 255, 0.15),
+    inset -20px -20px 35px rgba(0, 0, 0, 0.8);
+  position: relative;
+  overflow: hidden;
+  transform: perspective(1200px) rotateX(1deg);
+}
+
+.tv-body::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 4px 4px;
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+/* ------------------------------------ Plastic Shine ------------------------------------ */
+
+.tv-body::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 35px;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.18),
+    transparent 35%
+  );
+  pointer-events: none;
+}
+
+.brand {
+  color: #000000;
+  font-size: 20px;
+}
+
+.model {
+  color: #302303;
+  font-size: 10px;
+}
+
+.tv-speaker {
+  width: 120px;
+  border-radius: 18px;
+
+  background: linear-gradient(145deg, #4b4438, #2a251d);
+
+  border: 3px solid #201c16;
+
+  box-shadow:
+    inset 3px 3px 8px rgba(255, 255, 255, 0.08),
+    inset -5px -5px 10px rgba(0, 0, 0, 0.8);
+}
+
+.speaker-grid {
+  width: 100%;
+  height: 100%;
+
+  background-image: radial-gradient(circle, #111 28%, transparent 30%);
+
+  background-size: 8px 8px;
+
+  opacity: 0.9;
+}
+
+/* ------------------------------------ Screen ------------------------------------ */
+
+.crt-frame {
+  background: #020202;
+  border-radius: 35px;
+  border: 18px solid #13170f;
+  box-shadow:
+    inset 0 0 0px black,
+    0 15px 38px rgba(0, 0, 0, 0.8);
+  position: relative;
+  overflow: hidden;
+}
+
+.screen-image {
+  filter: brightness(0.65) contrast(1.2);
+}
+
+.screen-dark {
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.2),
+    rgba(0, 0, 0, 0.3)
+  );
+}
+
+.screen-content {
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  animation: screenPulse 5s infinite alternate;
+}
+
+.screen-content h1 {
+  font-size: 48px;
+  letter-spacing: 0.3em;
+}
+
+.screen-content h2 {
+  margin-top: 20px;
+  color: #e8c56a;
+  letter-spacing: 0.5em;
+}
+
+.screen-content p {
+  color: #ddd;
+}
+
+.channel-number {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  z-index: 20;
+  font-family: monospace;
+  color: #e8c56a;
+  letter-spacing: 0.4em;
+}
+
+/* ------------------------------------ Scan Lines ------------------------------------ */
+
+.scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.07) 0px,
+    rgba(255, 255, 255, 0.07) 1px,
+    transparent 4px,
+    transparent 7px
+  );
+  animation: scanMove 8s linear infinite;
+}
+
+@keyframes scanMove {
+  from {
+    background-position-y: 0;
+  }
+  to {
+    background-position-y: 50px;
+  }
+}
+
+/* ------------------------------------ Power Transition ------------------------------------ */
+
+.crt-transition {
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+}
+
+.crt-on {
+  animation: crtPowerOn 1.8s ease forwards;
+}
+
+@keyframes crtPowerOn {
+  0% {
+    opacity: 1;
+    background: black;
+    clip-path: inset(50% 0 50% 0);
+  }
+
+  30% {
+    background: white;
+    clip-path: inset(48% 0 48% 0);
+  }
+
+  55% {
+    clip-path: inset(0);
+    background: radial-gradient(ellipse, white, #e8c56a, black 70%);
+  }
+
+  75% {
+    background: black;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+.crt-off {
+  animation: crtPowerOff 1.2s ease forwards;
+}
+
+@keyframes crtPowerOff {
+  0% {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+
+  45% {
+    background: white;
+    clip-path: inset(49% 0 49% 0);
+  }
+
+  75% {
+    background: white;
+    clip-path: inset(49.5% 48% 49.5% 48%);
+  }
+
+  100% {
+    background: white;
+    opacity: 0;
+    clip-path: inset(50% 50% 50% 50%);
+  }
+}
+
+/* ------------------------------------ Channel Change Effect ------------------------------------ */
+
+.static-effect {
+  background: repeating-linear-gradient(
+    0deg,
+    white 0px,
+    white 2px,
+    black 3px,
+    black 5px
+  );
+
+  animation: staticNoise 0.6s linear;
+}
+
+@keyframes staticNoise {
+  0% {
+    opacity: 0;
+  }
+
+  30% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ------------------------------------ Buttons ------------------------------------ */
+
+.power-button {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #777, #111);
+  border: 5px solid #2a301f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    inset 6px 6px 15px rgba(255, 255, 255, 0.35),
+    inset -10px -10px 20px black,
+    0 12px 25px black;
+  transition: 0.2s;
+}
+
+.power-button:hover {
+  cursor: pointer;
+}
+
+.knob {
+  position: relative;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #777, #111);
+  border: 4px solid #23291d;
+  box-shadow:
+    inset 6px 6px 12px rgba(255, 255, 255, 0.25),
+    inset -8px -8px 15px rgba(0, 0, 0, 0.8),
+    0 10px 20px rgba(0, 0, 0, 0.8);
+}
+
+.knob-outer {
+  border-radius: 50%;
+  background: linear-gradient(145deg, #7b7b7b, #1b1b1b);
+}
+
+.knob-inner {
+  background: linear-gradient(145deg, #505050, #161616);
+  border-radius: 50%;
+  box-shadow:
+    inset 2px 2px 4px rgba(255, 255, 255, 0.15),
+    inset -3px -3px 5px rgba(0, 0, 0, 0.8);
+  transform-origin: center;
+}
+
+.knob-line {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.knob-label {
+  color: #ddd;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+}
+
+.menu-button {
+  width: 90px;
+  height: 50px;
+  border-radius: 8px;
+  background: linear-gradient(145deg, #666, #111);
+  border: 3px solid #333;
+  font-size: 0.8rem;
+  color: #ddd;
+  box-shadow:
+    inset 1px 1px 2px white,
+    0 8px 15px black;
+}
+
+.menu-button:hover {
+  cursor: pointer;
+}
+
+/* ------------------------------------ Screen Effects ------------------------------------ */
+
+.crt-frame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.08;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@keyframes screenPulse {
+  from {
+    filter: drop-shadow(0 0 5px rgba(232, 197, 106, 0.2));
+  }
+  to {
+    filter: drop-shadow(0 0 18px rgba(232, 197, 106, 0.45));
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+}
+
+.osd-download-btn {
+  padding: 8px 16px;
+  border: 1px solid #e8c56a;
+  background: rgba(0, 0, 0, 0.75);
+  color: #e8c56a;
+  font-family: monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+}
+
+.osd-download-btn:hover {
+  background: #e8c56a;
+  color: #111;
+  cursor: pointer;
+}
+
+/* ------------------------------------ Responsive Design ------------------------------------ */
+
+@media (max-width: 1024px) {
+  .tv-body {
+    padding: 18px;
+    border-width: 6px;
+  }
+
+  .crt-frame {
+    border-width: 12px;
+  }
+
+  .screen-content {
+    padding: 40px;
+  }
+
+  .screen-content h1 {
+    font-size: 38px;
+  }
+
+  .screen-content p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    overflow: hidden;
+  }
+
+  .tv-stage {
+    padding: 10px;
+  }
+
+  .tv-body {
+    width: 98vw;
+    height: 98vh;
+    border-radius: 20px;
+    padding: 12px;
+  }
+
+  .crt-frame {
+    border-width: 8px;
+    border-radius: 18px;
+  }
+
+  .screen-content {
+    padding: 24px;
+  }
+
+  .screen-content h1 {
+    font-size: 24px;
+    letter-spacing: 0.15em;
+  }
+
+  .screen-content h2 {
+    font-size: 13px;
+  }
+
+  .screen-content p {
+    margin-top: 18px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .channel-number {
+    top: 12px;
+    right: 12px;
+    font-size: 11px;
+  }
+
+  .controls {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .power-button {
+    width: 60px;
+    height: 60px;
+  }
+
+  .knob {
+    width: 56px;
+    height: 56px;
+  }
+
+  .menu-button {
+    width: 72px;
+    height: 40px;
+    font-size: 11px;
+  }
+
+  .creator-sticker {
+    font-size: 9px;
+
+    letter-spacing: 0.15em;
+  }
+
+  .tv-speaker {
+    display: none;
+  }
+}
