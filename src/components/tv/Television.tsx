@@ -43,7 +43,8 @@ const channels = [
           'Tailwind CSS',
           'Vite',
           'CSS Animations',
-          'Responsive Design',
+          'HTML',
+          'CSS',
         ],
         image:
           'https://res.cloudinary.com/gnnnuuqz/image/upload/v1787755366/Screenshot_From_2026-08-26_15-41-02.png',
@@ -63,6 +64,8 @@ const channels = [
           'Tailwind CSS',
           'Vite',
           'Firebase',
+          'HTML',
+          'CSS',
         ],
         image: '/artworks/tal.png',
       },
@@ -74,7 +77,17 @@ const channels = [
         description:
           'A professional project developed at QBurst for internal office resource management. Contributed to the front-end application, working with React, reusable UI components and application interfaces. The project is internal and cannot be publicly accessed.',
         showcase: false,
-        stack: ['React', 'TypeScript', 'SCSS', 'Django'],
+        stack: [
+          'React',
+          'TypeScript',
+          'SCSS',
+          'HTML',
+          'CSS',
+          'JavaScript',
+          'REST APIs',
+          'Redux',
+          'Google Authentication',
+        ],
         image: '/artworks/qburst.png',
       },
 
@@ -85,7 +98,17 @@ const channels = [
         description:
           'An internal application developed at QBurst for managing office seating and related booking workflows. Contributed to the front-end development using React and TypeScript. Access is restricted because this was an internal company project.',
         showcase: false,
-        stack: ['React', 'TypeScript', 'SCSS', 'Django'],
+        stack: [
+          'React',
+          'TypeScript',
+          'SCSS',
+          'HTML',
+          'CSS',
+          'JavaScript',
+          'REST APIs',
+          'Redux',
+          'Google Authentication',
+        ],
         image: '/artworks/qburst2.png',
       },
 
@@ -96,7 +119,7 @@ const channels = [
         description:
           'A website created for India Cafe to establish its online presence and showcase its restaurant offering. Worked on website development and customisation, including JavaScript-based enhancements and visual presentation.',
         showcase: true,
-        stack: ['Wix', 'JavaScript', 'Website Customisation', 'Web Design'],
+        stack: ['Wix', 'JavaScript', 'CMS', 'Photoshop'],
         image:
           'https://res.cloudinary.com/gnnnuuqz/image/upload/v1787755771/Screenshot_From_2026-08-26_15-48-18.png',
       },
@@ -108,7 +131,7 @@ const channels = [
         description:
           'A restaurant website developed to present the business online, communicate its offerings and provide visitors with an accessible browsing experience. Involved website customisation, visual design and JavaScript enhancements.',
         showcase: true,
-        stack: ['Wix', 'JavaScript', 'Website Customisation', 'Web Design'],
+        stack: ['Wix', 'JavaScript', 'CMS', 'Photoshop'],
         image:
           'https://res.cloudinary.com/gnnnuuqz/image/upload/v1787755770/Screenshot_From_2026-08-26_15-48-48.png',
       },
@@ -120,7 +143,7 @@ const channels = [
         description:
           'A website for a bakery business, presenting its brand and products through a customised online experience. Worked on website development, visual presentation and JavaScript-based enhancements.',
         showcase: true,
-        stack: ['Wix', 'JavaScript', 'Website Customisation', 'Web Design'],
+        stack: ['Wix', 'JavaScript', 'CMS', 'Photoshop'],
         image:
           'https://res.cloudinary.com/gnnnuuqz/image/upload/v1787755771/Screenshot_From_2026-08-26_15-49-05.png',
       },
@@ -138,20 +161,34 @@ const channels = [
 
     game: [
       {
+        title: 'WhisperLight',
+        url: '',
+        subtitle:
+          'A first-person horror prototype combining Unreal Engine 5 and custom haptic hardware',
+        description:
+          "WhisperLight is a first-person horror game prototype developed using Unreal Engine 5, exploring how physical hardware and motion-based interaction can create a more immersive gaming experience.\n\nThe project features a custom-built physical flashlight controller powered by an ESP32 microcontroller and a GY-6500/GY-9250 motion sensor module. Instead of relying entirely on traditional keyboard and mouse controls, players can physically move and orient the controller to interact with the in-game flashlight. The hardware communicates wirelessly with Unreal Engine through UDP, transmitting motion and button input to control the virtual flashlight.\n\nThe controller also incorporates a physical button, LED indicator and vibration motor. These components provide additional interaction and feedback between the player and the game. Motion data is processed using sensor fusion with the Madgwick algorithm, alongside zero calibration to establish the controller's initial orientation. Haptic feedback was integrated to create a heartbeat-like vibration effect as the in-game ghost encounter timer approaches its end, helping build tension and anticipation.\n\nOn the game development side, I worked on Blueprint scripting, first-person character controls and movement, interaction systems, simple physics, environment construction, lighting, and the user interface and menu systems. I also worked on connecting the hardware input with the game logic through UDP communication and Unreal Engine's UDP receiver integration.\n\nThe project involved experimenting with hardware integration, wireless communication, motion sensing and immersive interaction, combining game development with embedded systems to explore alternative ways of experiencing a horror game.",
+        stack: [
+          'Unreal Engine 5',
+          'Blueprint Visual Scripting',
+          'ESP32',
+          'C++',
+          'UDP Networking',
+          'Madgwick Sensor Fusion',
+          'Motion Sensors',
+          'Haptic Feedback',
+          'Hardware-Software Integration',
+          'Blender',
+        ],
+        image: '/artworks/game3.png',
+      },
+
+      {
         title: 'Scientist vs Virus',
         url: 'https://drive.google.com/file/d/1x3aZqPZHt2XBKUagxEsrO2q3HhJANjrs/view?usp=sharing',
         subtitle: 'A 2D mobile arcade game developed using Unity and C#',
         description:
-          'Scientist vs Virus is a 2D mobile game developed using Unity and C#. The game features 12 levels, with gameplay mechanics, player controls, collision systems and user interface elements developed as part of the project. I worked on implementing the core gameplay, level progression, menus and overall game functionality. The game was published on the Google Play Store and is currently unlisted.',
-        stack: [
-          'Unity',
-          'C#',
-          '2D Game Development',
-          'Gameplay Programming',
-          'Level Design',
-          'UI Development',
-          'Adobe Photoshop',
-        ],
+          'Scientist vs Virus is a 2D mobile arcade game developed independently using Unity and C#. I was responsible for the complete game development process, from implementing the core gameplay mechanics and player controls to designing the level progression, collision systems, menus and user interface. The game features 12 levels and includes the gameplay systems and functionality required for a complete playable experience. I also created the visual assets using Adobe Photoshop. The game was published on the Google Play Store and is currently unlisted.',
+        stack: ['Unity', 'C#', 'Adobe Photoshop'],
         image: '/artworks/game1.jpg',
       },
 
@@ -161,39 +198,9 @@ const channels = [
         subtitle:
           'A 2D arcade game focused on movement, obstacle avoidance and scoring',
         description:
-          'Piggy Dodge is a 2D arcade game developed using Unity and C#. The player must navigate through obstacles and avoid collisions to achieve a higher score. I implemented the player movement, random obstacle spawning, collision detection, scoring and high-score systems, along with the game-over and restart functionality and user interface. The game was published on the Google Play Store and is currently unlisted.',
-        stack: [
-          'Unity',
-          'C#',
-          '2D Game Development',
-          'Gameplay Programming',
-          'Player Controls',
-          'Collision Detection',
-          'UI & Game Systems',
-          'Adobe Photoshop',
-        ],
+          'Piggy Dodge is a 2D arcade game independently developed using Unity and C#. I handled the complete development of the game, including player movement, obstacle generation, collision detection, scoring, high-score tracking, game-over and restart systems, and the user interface. I also worked on creating and integrating the visual assets using Adobe Photoshop. The game was published on the Google Play Store and is currently unlisted.',
+        stack: ['Unity', 'C#', 'Adobe Photoshop'],
         image: '/artworks/game2.png',
-      },
-
-      {
-        title: 'WhisperLight',
-        url: '',
-        subtitle:
-          'A first-person horror prototype combining Unreal Engine 5 and custom haptic hardware',
-        description:
-          'WhisperLight is an experimental first-person horror game prototype developed as part of my MSc Game Development project at Abertay University. Built using Unreal Engine 5, the project explores the integration of physical hardware with an interactive game experience. I developed a custom ESP32-based controller incorporating motion sensing to control the in-game torch. The hardware communicates wirelessly with the game using UDP, while the game can send haptic feedback through a vibration motor. The project explores how physical interaction and tactile feedback can contribute to immersion in horror games.',
-        stack: [
-          'Unreal Engine 5',
-          'Blueprint Visual Scripting',
-          'ESP32',
-          'C++',
-          'UDP Networking',
-          'Motion Sensors',
-          'Haptic Feedback',
-          'Hardware–Software Integration',
-          'Blender',
-        ],
-        image: '/artworks/game3.png',
       },
 
       {
@@ -203,14 +210,7 @@ const channels = [
           'A narrative-driven visual novel developed using Ren’Py and Python',
         description:
           'Spy Glass is a team-developed visual novel set in an alternate-history version of 1960s America. Created as part of a university project, the game combines narrative storytelling, dialogue and interactive gameplay. I worked as the Lead Programmer and primary game programmer, developing gameplay functionality, implementing a coffee-making mechanic, customising the Ren’Py interface and integrating dialogue and branching narrative elements. The project gave me experience working within a collaborative game development team.',
-        stack: [
-          'Ren’Py',
-          'Python',
-          'Gameplay Programming',
-          'UI Customisation',
-          'Dialogue Systems',
-          'Narrative Integration',
-        ],
+        stack: ['Ren’Py', 'Python'],
         image:
           'https://img.itch.zone/aW1hZ2UvMzMwNDA4Mi8yMDk2NjI1NS5wbmc=/original/T%2FBaHz.png',
       },
@@ -221,15 +221,12 @@ const channels = [
         subtitle:
           'An experimental drawing-based game using a custom machine learning model',
         description:
-          'Draw to Defeat is an academic game prototype developed using Python and Pygame. The project explores the use of drawing recognition as a gameplay mechanic. I developed an in-game drawing interface and integrated a custom-trained drawing classification model based on the Google Quick, Draw! dataset. Players draw objects within the game, and the model is used to recognise their drawings as part of the interaction. The project also involved exploring the possibility of extending the experience into multiplayer gameplay.',
+          "Draw to Defeat is an experimental drawing-based game prototype developed using Python and Pygame. I developed the game and its drawing-based interaction system, integrating a custom-trained machine learning classification model based on Google's Quick, Draw! dataset. The game allows players to draw objects through an in-game interface, which are then processed by the model for recognition and used as part of the gameplay experience. I worked on preparing and integrating the model, connecting its predictions to the game logic and building the overall gameplay prototype. I also explored the possibility of extending the experience into multiplayer gameplay.",
         stack: [
           'Python',
           'Pygame',
           'Machine Learning',
-          'Drawing Classification',
           'Google Quick, Draw! Dataset',
-          'Game Prototyping',
-          'Interactive Systems',
         ],
       },
 
@@ -239,14 +236,8 @@ const channels = [
         subtitle:
           'A networking prototype exploring real-time multiplayer communication using Python',
         description:
-          'Networked Ping Pong is a small experimental multiplayer game prototype developed using Python. The project explores communication between game instances using UDP networking, with a focus on exchanging game data between connected players. It was an opportunity to experiment with network communication and understand the fundamentals of building multiplayer game experiences.',
-        stack: [
-          'Python',
-          'UDP Networking',
-          'Socket Programming',
-          'Multiplayer Game Prototyping',
-          'Network Communication',
-        ],
+          'Networked Ping Pong is a multiplayer game prototype developed using Python, exploring real-time communication between connected game instances. I developed the prototype and implemented UDP-based network communication using Python socket programming to exchange game data between players. The project helped me experiment with network communication, synchronising game state and understanding the technical challenges involved in developing multiplayer experiences.',
+        stack: ['Python', 'UDP Networking', 'Socket Programming'],
       },
     ],
   },
