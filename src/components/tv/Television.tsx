@@ -16,85 +16,111 @@ const channels = [
     type: 'home',
     title: 'UJWAL RAJEEV',
     image: '/background/channel-1-background.png',
-    heading: 'FRONT-END DEVELOPMENT WITH A CREATIVE EDGE',
+    heading: 'SOFTWARE DEVELOPER · GAME DEVELOPER · ARTIST',
     description:
-      'I’m a front-end developer and software engineer who enjoys turning ideas and designs into responsive, interactive websites. I work with React, JavaScript, TypeScript, HTML and CSS/SCSS, with experience building and maintaining production websites and web applications. I combine technical problem-solving with an interest in visual design, usability and interaction to create websites that are both functional and engaging.',
+      'I create, build and experiment across technology and art. From software applications and interactive games to photography, films, graphic design and traditional artwork, I enjoy turning ideas into things people can experience.',
   },
 
   {
     id: 'CH 02',
     type: 'web',
     title: 'PORTFOLIO',
-    subtitle: 'WEBSITES & WEBAPPS',
+    subtitle: 'WEB DEVELOPMENT',
     description:
-      'A collection of my web development projects, showcasing my skills in creating responsive and interactive websites.',
+      'A selection of websites and web applications I have developed, contributed to and maintained. From production React applications to business websites, these projects reflect my experience in front-end development, full-stack technologies and creating practical digital experiences.',
+
     website: [
       {
-        title: 'Portfolio Website (This)',
+        title: 'Personal Portfolio',
         url: 'https://ujwalrajeev.vercel.app',
-        subtitle: 'Portfolio Website',
-        showcase: true,
-        stack: ['React', 'TypeScript', 'TailwindCSS', 'Vite'],
-        image:
-          'https://res.cloudinary.com/gnnnuuqz/image/upload/v1787755366/Screenshot_From_2026-08-26_15-41-02.png',
-      },
-      {
-        title: 'The Artwork Labs',
-        url: 'https://theartworklabs.com',
-        subtitle: 'Art Studio website',
+        subtitle: 'Interactive Personal Portfolio',
+        description:
+          'An interactive portfolio designed around a vintage television interface. It brings together my work in software development, game development, photography and visual arts in an unconventional presentation. Built with a focus on responsive layouts, reusable components and interactive user experiences.',
         showcase: true,
         stack: [
           'React',
-          'SCSS',
           'TypeScript',
-          'TailwindCSS',
+          'Tailwind CSS',
+          'Vite',
+          'CSS Animations',
+          'Responsive Design',
+        ],
+        image:
+          'https://res.cloudinary.com/gnnnuuqz/image/upload/v1787755366/Screenshot_From_2026-08-26_15-41-02.png',
+      },
+
+      {
+        title: 'The Artwork Labs',
+        url: 'https://theartworklabs.com',
+        subtitle: 'Creative Studio Website',
+        description:
+          'A website for The Artwork Labs, a creative venture bringing together technology, design and artistic work. Developed using React and TypeScript, with a combination of SCSS and Tailwind CSS for styling and Firebase for backend services.',
+        showcase: true,
+        stack: [
+          'React',
+          'TypeScript',
+          'SCSS',
+          'Tailwind CSS',
           'Vite',
           'Firebase',
         ],
         image: '/artworks/tal.png',
       },
+
       {
         title: 'ManagIn',
         url: '',
-        subtitle:
-          'Internal Project for resource management in offices (Access restricted as it is an internal project)',
+        subtitle: 'Enterprise Resource Management Application',
+        description:
+          'A professional project developed at QBurst for internal office resource management. Contributed to the front-end application, working with React, reusable UI components and application interfaces. The project is internal and cannot be publicly accessed.',
         showcase: false,
-        stack: ['React', 'SCSS', 'TypeScript', 'Django'],
+        stack: ['React', 'TypeScript', 'SCSS', 'Django'],
         image: '/artworks/qburst.png',
       },
+
       {
         title: 'BookMySeat',
         url: '',
-        subtitle:
-          'Internal Project for seating management in offices (Access restricted as it is an internal project)',
+        subtitle: 'Office Seating Management Application',
+        description:
+          'An internal application developed at QBurst for managing office seating and related booking workflows. Contributed to the front-end development using React and TypeScript. Access is restricted because this was an internal company project.',
         showcase: false,
-        stack: ['React', 'SCSS', 'TypeScript', 'Django'],
+        stack: ['React', 'TypeScript', 'SCSS', 'Django'],
         image: '/artworks/qburst2.png',
       },
+
       {
         title: 'India Cafe',
         url: 'https://indiacafe.co.uk',
         subtitle: 'Restaurant Website',
+        description:
+          'A website created for India Cafe to establish its online presence and showcase its restaurant offering. Worked on website development and customisation, including JavaScript-based enhancements and visual presentation.',
         showcase: true,
-        stack: ['Wix', 'JavaScript'],
+        stack: ['Wix', 'JavaScript', 'Website Customisation', 'Web Design'],
         image:
           'https://res.cloudinary.com/gnnnuuqz/image/upload/v1787755771/Screenshot_From_2026-08-26_15-48-18.png',
       },
+
       {
         title: 'Biriyaniwala',
         url: 'https://biriyaniwala.co.uk',
         subtitle: 'Restaurant Website',
+        description:
+          'A restaurant website developed to present the business online, communicate its offerings and provide visitors with an accessible browsing experience. Involved website customisation, visual design and JavaScript enhancements.',
         showcase: true,
-        stack: ['Wix', 'JavaScript'],
+        stack: ['Wix', 'JavaScript', 'Website Customisation', 'Web Design'],
         image:
           'https://res.cloudinary.com/gnnnuuqz/image/upload/v1787755770/Screenshot_From_2026-08-26_15-48-48.png',
       },
+
       {
         title: 'McBakes',
         url: 'https://mcbakes.co.uk',
         subtitle: 'Bakery Website',
+        description:
+          'A website for a bakery business, presenting its brand and products through a customised online experience. Worked on website development, visual presentation and JavaScript-based enhancements.',
         showcase: true,
-        stack: ['Wix', 'JavaScript'],
+        stack: ['Wix', 'JavaScript', 'Website Customisation', 'Web Design'],
         image:
           'https://res.cloudinary.com/gnnnuuqz/image/upload/v1787755771/Screenshot_From_2026-08-26_15-49-05.png',
       },
@@ -107,45 +133,120 @@ const channels = [
     title: 'PORTFOLIO',
     subtitle: 'GAMES',
     image: '/background/games-background.png',
-    description: 'Game design and developement',
+    description:
+      'GAME DEVELOPMENT, GAMEPLAY PROGRAMMING & INTERACTIVE EXPERIENCES',
+
     game: [
       {
         title: 'Scientist vs Virus',
         url: 'https://drive.google.com/file/d/1x3aZqPZHt2XBKUagxEsrO2q3HhJANjrs/view?usp=sharing',
-        subtitle:
-          'A 2D Game built in Unity and published on Google Play Store (currently unlisted)',
-        description: '',
-        stack: ['Unity', 'C#', 'Photoshop (for some assets)'],
+        subtitle: 'A 2D mobile arcade game developed using Unity and C#',
+        description:
+          'Scientist vs Virus is a 2D mobile game developed using Unity and C#. The game features 12 levels, with gameplay mechanics, player controls, collision systems and user interface elements developed as part of the project. I worked on implementing the core gameplay, level progression, menus and overall game functionality. The game was published on the Google Play Store and is currently unlisted.',
+        stack: [
+          'Unity',
+          'C#',
+          '2D Game Development',
+          'Gameplay Programming',
+          'Level Design',
+          'UI Development',
+          'Adobe Photoshop',
+        ],
         image: '/artworks/game1.jpg',
       },
+
       {
         title: 'Piggy Dodge',
         url: 'https://drive.google.com/file/d/13Z-bEIoarvo7GvX2tC_RMwNvul8oT2tx/view?usp=sharing',
         subtitle:
-          'A 2D Game built in Unity and published on Google Play Store (currently unlisted)',
-        description: '',
-        stack: ['Unity', 'C#', 'Photoshop (for some assets)'],
+          'A 2D arcade game focused on movement, obstacle avoidance and scoring',
+        description:
+          'Piggy Dodge is a 2D arcade game developed using Unity and C#. The player must navigate through obstacles and avoid collisions to achieve a higher score. I implemented the player movement, random obstacle spawning, collision detection, scoring and high-score systems, along with the game-over and restart functionality and user interface. The game was published on the Google Play Store and is currently unlisted.',
+        stack: [
+          'Unity',
+          'C#',
+          '2D Game Development',
+          'Gameplay Programming',
+          'Player Controls',
+          'Collision Detection',
+          'UI & Game Systems',
+          'Adobe Photoshop',
+        ],
         image: '/artworks/game2.png',
       },
+
       {
         title: 'WhisperLight',
         url: '',
         subtitle:
-          'A 3D Game built in Unreal Engine 5 and custom haptic input hardware',
+          'A first-person horror prototype combining Unreal Engine 5 and custom haptic hardware',
         description:
-          'WhisperLight is a 3D Horror Game developed on Unreal Engine 5. Also built custom hardware using ESP32 which is used for input control of a torch in the game and also it has custom haptic feedback from the game.',
-        stack: ['Unreal Engine 5', 'Blender (for some assets)'],
+          'WhisperLight is an experimental first-person horror game prototype developed as part of my MSc Game Development project at Abertay University. Built using Unreal Engine 5, the project explores the integration of physical hardware with an interactive game experience. I developed a custom ESP32-based controller incorporating motion sensing to control the in-game torch. The hardware communicates wirelessly with the game using UDP, while the game can send haptic feedback through a vibration motor. The project explores how physical interaction and tactile feedback can contribute to immersion in horror games.',
+        stack: [
+          'Unreal Engine 5',
+          'Blueprint Visual Scripting',
+          'ESP32',
+          'C++',
+          'UDP Networking',
+          'Motion Sensors',
+          'Haptic Feedback',
+          'Hardware–Software Integration',
+          'Blender',
+        ],
         image: '/artworks/game3.png',
       },
+
       {
-        title: 'SpyGlass',
+        title: 'Spy Glass',
         url: 'https://sebastian-rolin.itch.io/spy-glass',
-        subtitle: "A 2D game developed using Ren'Py",
+        subtitle:
+          'A narrative-driven visual novel developed using Ren’Py and Python',
         description:
-          'Spy Glass is a visual novel style game set in an alt-history 1960s America. Worked as the main game programmer along with collegues. Done as a part of university project.',
-        stack: ["Ren'Py", 'Python'],
+          'Spy Glass is a team-developed visual novel set in an alternate-history version of 1960s America. Created as part of a university project, the game combines narrative storytelling, dialogue and interactive gameplay. I worked as the Lead Programmer and primary game programmer, developing gameplay functionality, implementing a coffee-making mechanic, customising the Ren’Py interface and integrating dialogue and branching narrative elements. The project gave me experience working within a collaborative game development team.',
+        stack: [
+          'Ren’Py',
+          'Python',
+          'Gameplay Programming',
+          'UI Customisation',
+          'Dialogue Systems',
+          'Narrative Integration',
+        ],
         image:
           'https://img.itch.zone/aW1hZ2UvMzMwNDA4Mi8yMDk2NjI1NS5wbmc=/original/T%2FBaHz.png',
+      },
+
+      {
+        title: 'Draw to Defeat',
+        url: '',
+        subtitle:
+          'An experimental drawing-based game using a custom machine learning model',
+        description:
+          'Draw to Defeat is an academic game prototype developed using Python and Pygame. The project explores the use of drawing recognition as a gameplay mechanic. I developed an in-game drawing interface and integrated a custom-trained drawing classification model based on the Google Quick, Draw! dataset. Players draw objects within the game, and the model is used to recognise their drawings as part of the interaction. The project also involved exploring the possibility of extending the experience into multiplayer gameplay.',
+        stack: [
+          'Python',
+          'Pygame',
+          'Machine Learning',
+          'Drawing Classification',
+          'Google Quick, Draw! Dataset',
+          'Game Prototyping',
+          'Interactive Systems',
+        ],
+      },
+
+      {
+        title: 'Networked Ping Pong',
+        url: '',
+        subtitle:
+          'A networking prototype exploring real-time multiplayer communication using Python',
+        description:
+          'Networked Ping Pong is a small experimental multiplayer game prototype developed using Python. The project explores communication between game instances using UDP networking, with a focus on exchanging game data between connected players. It was an opportunity to experiment with network communication and understand the fundamentals of building multiplayer game experiences.',
+        stack: [
+          'Python',
+          'UDP Networking',
+          'Socket Programming',
+          'Multiplayer Game Prototyping',
+          'Network Communication',
+        ],
       },
     ],
   },
@@ -156,7 +257,8 @@ const channels = [
     title: 'PORTFOLIO',
     subtitle: 'TRADITIONAL ART',
     image: '/background/art-background.jpg',
-    description: 'Some of the drawings and paintings created by me',
+    description:
+      'A collection of my traditional artwork, featuring drawings, sketches and paintings. I enjoy experimenting with different subjects, techniques and mediums, using art as a way to explore ideas and express creativity.',
     images: [
       '/artworks/drawing1.png',
       '/artworks/drawing2.png',
@@ -182,7 +284,8 @@ const channels = [
     title: 'PORTFOLIO',
     subtitle: 'PHOTOGRAPHY',
     image: '/background/photography-background.jpg',
-    description: 'From my photography collection. More on my Instagram',
+    description:
+      'A collection of moments, places and perspectives captured through my lens. I enjoy exploring light, composition, colours and visual storytelling through photography. Each photograph represents a moment or detail that caught my attention. Explore more of my work on Instagram.',
     images: [
       '/artworks/photography1.png',
       '/artworks/photography2.png',
@@ -209,11 +312,10 @@ const channels = [
     id: 'CH 06',
     type: 'media',
     title: 'PORTFOLIO',
-    subtitle: 'GRAPHIC DESIGN, PHOTO AND VIDEO EDITING',
-    image:
-      '/background/media-background.svg',
+    subtitle: 'VISUAL DESIGN & CREATIVE MEDIA',
+    image: '/background/media-background.svg',
     description:
-      'Created graphic designs for many business in UK and India. Also interested in photo and video editing',
+      'A collection of creative work spanning graphic design, photo editing and video production. I have created visual content and design materials for businesses across the UK and India, exploring different styles and approaches to visual communication. I also enjoy photography, cinematography, video editing and experimenting with visual storytelling. Here are a few selected video projects.',
     links: [
       'https://www.youtube.com/watch?v=0BhDE2ikQ_Y',
       'https://www.youtube.com/watch?v=GSeE-w3Nta8',
@@ -224,127 +326,53 @@ const channels = [
   {
     id: 'CH 07',
     type: 'about',
-    title: 'ABOUT',
-    description: 'THE DEVELOPER BEHIND THE INTERFACE',
+    title: 'ABOUT ME',
+    description: 'A LITTLE ABOUT THE PERSON BEHIND THE WORK',
     image: '/background/about-background.jpg',
     sections: [
       {
         title: 'WHO I AM',
         content:
-          "I'm Ujwal Rajeev, a Front-End Developer and Software Engineer based in Dundee, Scotland. I enjoy taking ideas, designs and concepts and turning them into responsive, interactive websites that work across different screen sizes and devices. I have professional experience building and maintaining web applications, along with a background in creative design that gives me a strong interest in how websites look, feel and behave.",
+          "I'm Ujwal Rajeev, a Software Developer, Game Developer and Artist with a background in Computer Science and Game Development. I enjoy exploring the intersection of technology, creativity and storytelling. From building web applications and interactive games to photography, filmmaking and traditional art, I like experimenting with ideas and bringing them to life.",
       },
-
-      {
-        title: 'FRONT-END',
-        list: [
-          'HTML5',
-          'CSS3',
-          'SCSS / Sass',
-          'JavaScript (ES6+)',
-          'TypeScript',
-          'React',
-          'Responsive Design',
-          'UI/UX',
-          'Interactive Interfaces',
-        ],
-      },
-
-      {
-        title: 'BACK-END & WEB TECHNOLOGIES',
-        list: [
-          'Python',
-          'Node.js',
-          'Flask',
-          'SQL',
-          'Firebase',
-          'AWS',
-          'Git',
-          'Linux',
-        ],
-      },
-
-      {
-        title: 'DESIGN & CREATIVE',
-        list: [
-          'UI / UX Design',
-          'Graphic Design',
-          'Brand Identity',
-          'Visual Design',
-          'Photography',
-          'Photo Editing',
-          'Video Editing',
-          'Traditional Drawing',
-          'Illustration',
-        ],
-      },
-
-      {
-        title: 'OTHER THINGS I BUILD',
-        list: [
-          'Unity Games',
-          'Unreal Engine 5',
-          'C++ Game Development',
-          'Interactive Prototypes',
-          'Creative Coding',
-          'Hardware Prototypes',
-        ],
-      },
-
       {
         title: 'EDUCATION',
         timeline: [
           {
-            year: '2026',
-            title: 'MSc Computer Games Technology',
-            place: 'Abertay University, Dundee',
+            year: '2024 - 2026',
+            title: 'MSc Game Development',
+            place: 'Abertay University, Dundee, Scotland',
           },
           {
-            year: '2022',
+            year: '2018 - 2022',
             title: 'B.Tech Computer Science & Engineering',
-            place: 'Federal Institute of Science and Technology, Kerala',
+            place: 'Federal Institute of Science and Technology, Kerala, India',
           },
         ],
       },
-
       {
         title: 'EXPERIENCE',
         timeline: [
           {
-            year: '2025 – Present',
-            title: 'Crew Member',
-            place: "McDonald's",
-          },
-          {
-            year: '2024 – 2025',
-            title: 'Web Developer, Graphics designer and IT Lead',
+            year: '2024 - 2025',
+            title: 'Web Developer, Graphic Designer & IT Lead',
             place: 'BK Ventures',
           },
           {
-            year: '2022 – 2024',
+            year: '2022 - 2024',
             title: 'Software Engineer',
-            place: 'QBurst',
+            place: 'QBurst, Kozhikode, Kerala, India',
           },
         ],
       },
-
+      {
+        title: 'BEYOND DEVELOPMENT',
+        content:
+          "Outside software and game development, I enjoy photography, cinematography, video editing, graphic design and traditional art. I'm curious about how things work, enjoy learning new skills and often find inspiration in completely different creative fields.",
+      },
       {
         title: 'LANGUAGES',
         list: ['English', 'Malayalam', 'Hindi', 'Tamil'],
-      },
-
-      {
-        title: 'INTERESTS',
-        list: [
-          'Web Design',
-          'Cinema',
-          'Photography',
-          'Storytelling',
-          'Graphic Design',
-          'Game Development',
-          'Creative Coding',
-          'Electronics',
-          'Digital Art',
-        ],
       },
     ],
   },
@@ -357,12 +385,11 @@ const channels = [
     image: '/background/contact-background.jpg',
     contact: {
       email: 'ujwalrajeev@gmail.com',
-      phone: '+44 (0)7733 610684',
+      phone: '+91 96338 59158',
       instagram: 'https://instagram.com/ujwalrajeev',
       github: 'https://github.com/ujwalrajeev',
-      location: 'Dundee, Scotland (Willing to relocate)',
-      availability:
-        'Available for Freelance, Part-time and Full-time Opportunities',
+      location: 'India · Open to Relocation',
+      availability: 'Open to Full-time, Part-time and Freelance Opportunities',
     },
   },
 ];
@@ -598,186 +625,348 @@ export default function Television() {
             {tvOn && (
               <div className="screen-content scrollbar-hide relative z-10 overflow-y-auto">
                 {channels[channel].type === 'home' && (
-                  <div className="flex h-full w-full flex-col items-center justify-center gap-4 px-6 py-4">
-                    <h1 className="text-2xl font-bold">
+                  <div className="home-channel flex h-full w-full flex-col items-center justify-center px-6 py-8 text-center">
+                    <p className="mb-4 text-xs font-semibold tracking-[0.4em] text-[#e8c56a]">
+                      WELCOME TO MY PORTFOLIO
+                    </p>
+
+                    <h1 className="text-3xl font-bold tracking-[0.18em] text-[#e8c56a] md:text-4xl">
                       {channels[channel].title}
                     </h1>
-                    <h2 className="text-center text-lg font-semibold">
+
+                    <h2 className="mt-5 max-w-2xl text-lg leading-relaxed font-semibold tracking-wide text-white md:text-2xl">
                       {channels[channel].heading}
                     </h2>
-                    <h3 className="text-md text-center">
+
+                    <p className="mt-5 max-w-xl text-sm leading-7 text-white/75 md:text-base">
                       {channels[channel].description}
-                    </h3>
-                    {/* <p>
-                      (Created in React. Try all the TV buttons and arrow keys)
-                    </p> */}
+                    </p>
+
+                    <div className="mt-8 flex flex-col items-center gap-2">
+                      <span className="text-xs tracking-[0.25em] text-[#e8c56a]">
+                        EXPLORE THE CHANNELS
+                      </span>
+                      <span className="text-xs tracking-wider text-white/50">
+                        USE THE TV CONTROLS OR ARROW KEYS
+                      </span>
+                    </div>
                   </div>
                 )}
 
                 {channels[channel].type === 'web' && (
-                  <div className="h-full w-full px-6 py-4">
+                  <div className="web-channel h-full w-full px-6 py-4">
                     <h1 className="text-4xl tracking-[0.25em]">
                       {channels[channel].title}
                     </h1>
 
-                    <h2 className="text-sm tracking-[0.3em] text-[#e8c56a]">
+                    <h2 className="mt-2 text-sm tracking-[0.3em] text-[#e8c56a]">
                       {channels[channel].subtitle}
                     </h2>
 
-                    <div className="mt-10 flex flex-col gap-6">
+                    {channels[channel].description && (
+                      <p className="mt-5 max-w-3xl text-sm leading-7 text-white/75">
+                        {channels[channel].description}
+                      </p>
+                    )}
+
+                    <div className="mt-10 flex flex-col gap-10">
                       {channels[channel].website?.map((website, index) => (
-                        <div
-                          key={index}
-                          className="cursor-pointer"
-                          onClick={() =>
-                            openWebsite(website.url, website.showcase)
-                          }
+                        <article
+                          key={website.title}
+                          className="web-project-card border-b border-[#e8c56a]/30 pb-8 last:border-b-0"
                         >
-                          <div className="relative overflow-hidden rounded-lg border border-[#e8c56a]/40">
-                            <img
-                              src={website.image}
-                              alt={website.title}
-                              className="aspect-video w-full object-cover transition duration-500 group-hover:scale-110"
-                            />
+                          <div className="flex flex-col gap-5 md:flex-row">
+                            <div
+                              className={`web-image-container relative aspect-video w-full shrink-0 overflow-hidden rounded-md border border-[#e8c56a]/40 md:w-[320px] lg:w-[380px] ${
+                                website.showcase ? 'cursor-pointer' : ''
+                              }`}
+                              onClick={() => {
+                                if (website.showcase) {
+                                  openWebsite(website.url, true);
+                                }
+                              }}
+                            >
+                              {website.image && (
+                                <img
+                                  src={website.image}
+                                  alt={`${website.title} website screenshot`}
+                                  loading="lazy"
+                                  className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                                />
+                              )}
 
-                            {website.showcase && (
-                              <div className="absolute top-2 right-2 bg-black/60 px-2 text-xs text-[#e8c56a]">
-                                VIEW PROJECT
+                              <div className="absolute top-2 right-2 rounded-sm bg-black/75 px-3 py-1 text-[10px] tracking-widest text-[#e8c56a]">
+                                {website.showcase
+                                  ? 'PUBLIC PROJECT'
+                                  : 'PRIVATE PROJECT'}
                               </div>
-                            )}
+                            </div>
+
+                            <div className="flex min-w-0 flex-1 flex-col items-start">
+                              <p className="mb-1 text-xs tracking-[0.2em] text-[#e8c56a]/70">
+                                PROJECT {String(index + 1).padStart(2, '0')}
+                              </p>
+
+                              <h3 className="text-2xl font-bold tracking-wider text-[#e8c56a]">
+                                {website.title}
+                              </h3>
+
+                              <p className="mt-2 text-sm leading-relaxed font-semibold text-white">
+                                {website.subtitle}
+                              </p>
+
+                              {website.description && (
+                                <p className="mt-3 text-sm leading-7 text-white/75">
+                                  {website.description}
+                                </p>
+                              )}
+
+                              {website.stack?.length > 0 && (
+                                <div className="mt-4">
+                                  <p className="mb-2 text-xs font-bold tracking-[0.2em] text-[#e8c56a]">
+                                    TECHNOLOGIES & TOOLS
+                                  </p>
+
+                                  <div className="mt-2 flex flex-wrap gap-2">
+                                    {website.stack.map((technology) => (
+                                      <span
+                                        key={technology}
+                                        className="rounded-sm border border-[#e8c56a]/40 bg-[#e8c56a]/10 px-2 py-1 text-xs text-[#f5e6bd]"
+                                      >
+                                        {technology}
+                                      </span>
+                                    ))}
+                                  </div>
+                                </div>
+                              )}
+
+                              {website.showcase && website.url ? (
+                                <button
+                                  className="osd-download-btn mt-5"
+                                  onClick={() => openWebsite(website.url, true)}
+                                  aria-label={`Visit ${website.title} website`}
+                                >
+                                  VISIT WEBSITE
+                                </button>
+                              ) : (
+                                <span className="mt-5 text-xs tracking-widest text-white/50">
+                                  <span className="text-[#e8c56a]">●</span>{' '}
+                                  ACCESS RESTRICTED
+                                </span>
+                              )}
+                            </div>
                           </div>
-
-                          <div className="mt-3 mb-10 flex flex-col items-center">
-                            <p className="text-[1.3rem] font-bold text-white">
-                              {website.title}
-                            </p>
-
-                            <p className="text-xs text-[#c5b57d]">
-                              {website.subtitle}
-                            </p>
-
-                            <p className="text-xs text-[#c5b57d]">
-                              [{website.stack.join(', ')}]
-                            </p>
-                          </div>
-                        </div>
+                        </article>
                       ))}
                     </div>
                   </div>
                 )}
 
                 {channels[channel].type === 'game' && (
-                  <div className="h-full w-full px-6 py-4">
-                    <h1 className="text-4xl tracking-[0.25em]">
-                      {channels[channel].title}
-                    </h1>
+                  <div className="game-channel h-full w-full px-6 py-6">
+                    <div className="mb-8">
+                      <h1 className="text-4xl tracking-[0.25em]">
+                        {channels[channel].title}
+                      </h1>
 
-                    <h2 className="text-[1.2rem] font-bold tracking-[0.3em] text-[#e8c56a]">
-                      {channels[channel].subtitle}
-                    </h2>
+                      <h2 className="text-xl font-bold tracking-[0.3em] text-[#e8c56a]">
+                        {channels[channel].subtitle}
+                      </h2>
 
-                    <h3 className="text-[1rem] tracking-[0.3em] text-[#e8c56a]">
-                      {channels[channel].description}
-                    </h3>
+                      <p className="mt-3 text-sm tracking-[0.15em] text-[#e8c56a]">
+                        {channels[channel].description}
+                      </p>
 
-                    <div className="mt-10 flex w-full flex-col gap-6">
+                      <div className="mt-5 h-px w-full bg-[#e8c56a]/40" />
+                    </div>
+
+                    <div className="flex flex-col gap-10">
                       {channels[channel].game?.map((game, index) => (
-                        <div key={index} className="flex h-fit w-full gap-5">
-                          <img src={game.image} className="w-80" />
-                          <div className="flex flex-col items-start">
-                            <p className="font-bold] text-[1.4rem]">
-                              {game.title}
-                            </p>
-                            <p className="text-[0.85rem] font-bold">
-                              {game.subtitle}
-                            </p>
-                            <p className="text-[0.7rem]">{game.description}</p>
-                            <p className="text-[0.7rem]">
-                              [{game.stack.join(', ')}]
-                            </p>
-                            {game.url !== '' && (
-                              <button
-                                className="osd-download-btn mt-5"
-                                onClick={() => window.open(game.url, '_blank')}
-                              >
-                                Download
-                              </button>
+                        <article
+                          key={game.title}
+                          className="game-card flex flex-col gap-5 border-b border-[#e8c56a]/30 pb-8 last:border-b-0"
+                        >
+                          <div className="flex flex-col gap-5 md:flex-row">
+                            {game.image && (
+                              <div className="game-image-container w-full shrink-0 overflow-hidden rounded-md border border-[#e8c56a]/40 md:w-64 lg:h-64 lg:w-[30rem]">
+                                <img
+                                  src={game.image}
+                                  alt={`${game.title} game screenshot`}
+                                  loading="lazy"
+                                  className="h-full min-h-40 w-full object-cover transition-transform duration-500 hover:scale-105"
+                                />
+                              </div>
                             )}
+
+                            <div className="flex min-w-0 flex-1 flex-col items-start">
+                              <p className="mb-1 text-xs tracking-[0.2em] text-[#e8c56a]/70">
+                                PROJECT {String(index + 1).padStart(2, '0')}
+                              </p>
+
+                              <h3 className="text-2xl font-bold tracking-wider text-[#e8c56a]">
+                                {game.title}
+                              </h3>
+
+                              <p className="mt-2 text-sm leading-relaxed font-semibold">
+                                {game.subtitle}
+                              </p>
+
+                              {game.description && (
+                                <p className="mt-3 text-sm leading-7 text-white/80">
+                                  {game.description}
+                                </p>
+                              )}
+
+                              {game.stack?.length > 0 && (
+                                <div className="mt-4">
+                                  <p className="mb-2 text-xs font-bold tracking-[0.2em] text-[#e8c56a]">
+                                    TECHNOLOGIES & TOOLS
+                                  </p>
+
+                                  <div className="mt-2 flex flex-wrap gap-2">
+                                    {game.stack.map((technology) => (
+                                      <span
+                                        key={technology}
+                                        className="rounded-sm border border-[#e8c56a]/40 bg-[#e8c56a]/10 px-2 py-1 text-xs text-[#f5e6bd]"
+                                      >
+                                        {technology}
+                                      </span>
+                                    ))}
+                                  </div>
+                                </div>
+                              )}
+
+                              {game.url && (
+                                <button
+                                  className="osd-download-btn mt-5"
+                                  onClick={() =>
+                                    window.open(
+                                      game.url,
+                                      '_blank',
+                                      'noopener,noreferrer'
+                                    )
+                                  }
+                                  aria-label={`Open ${game.title} project`}
+                                >
+                                  {game.title === 'Spy Glass'
+                                    ? 'PLAY GAME'
+                                    : 'VIEW PROJECT'}
+                                </button>
+                              )}
+                            </div>
                           </div>
-                        </div>
+                        </article>
                       ))}
                     </div>
                   </div>
                 )}
 
                 {channels[channel].type === 'art' && (
-                  <div className="h-full w-full px-6 py-4">
+                  <div className="art-channel h-full w-full px-6 py-4">
                     <h1 className="text-4xl tracking-[0.25em]">
                       {channels[channel].title}
                     </h1>
 
-                    <h2 className="text-[1.2rem] font-bold tracking-[0.3em] text-[#e8c56a]">
+                    <h2 className="mt-2 text-xl font-bold tracking-[0.3em] text-[#e8c56a]">
                       {channels[channel].subtitle}
                     </h2>
 
-                    <h3 className="text-[1rem] tracking-[0.3em] text-[#e8c56a]">
-                      {channels[channel].description}
-                    </h3>
+                    {channels[channel].description && (
+                      <p className="mt-4 max-w-3xl text-sm leading-7 text-white/75">
+                        {channels[channel].description}
+                      </p>
+                    )}
 
-                    <div className="mt-10 flex w-full flex-wrap gap-6">
+                    <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
                       {channels[channel].images?.map((image, index) => (
-                        <img
-                          src={image}
-                          className="h-fit w-70 hover:w-80"
-                          key={index}
-                        />
+                        <figure
+                          key={image}
+                          className="artwork-card group relative overflow-hidden rounded-md border border-[#e8c56a]/30 bg-[#17170f]"
+                        >
+                          <div className="aspect-[4/3] overflow-hidden">
+                            <img
+                              src={image}
+                              alt={`${channels[channel].subtitle} artwork ${index + 1}`}
+                              loading="lazy"
+                              className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+                            />
+                          </div>
+
+                          <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 to-transparent px-4 pt-8 pb-3">
+                            <p className="text-xs tracking-[0.2em] text-[#e8c56a]">
+                              ARTWORK {String(index + 1).padStart(2, '0')}
+                            </p>
+                          </figcaption>
+                        </figure>
                       ))}
                     </div>
                   </div>
                 )}
 
                 {channels[channel].type === 'media' && (
-                  <div className="h-full w-full px-6 py-4">
+                  <div className="media-channel h-full w-full px-6 py-4">
                     <h1 className="text-4xl tracking-[0.25em]">
                       {channels[channel].title}
                     </h1>
 
-                    <h2 className="text-[1.2rem] font-bold tracking-[0.3em] text-[#e8c56a]">
+                    <h2 className="mt-2 text-xl font-bold tracking-[0.3em] text-[#e8c56a]">
                       {channels[channel].subtitle}
                     </h2>
 
-                    <h3 className="text-[1rem] tracking-[0.3em] text-[#e8c56a]">
-                      {channels[channel].description}
-                    </h3>
+                    {channels[channel].description && (
+                      <p className="mt-4 max-w-3xl text-sm leading-7 text-white/75">
+                        {channels[channel].description}
+                      </p>
+                    )}
 
-                    <div className="mt-10 grid w-full grid-cols-2 gap-6">
+                    <div className="mt-10 grid w-full grid-cols-1 gap-8 sm:grid-cols-2">
                       {channels[channel].links?.map((link, index) => {
                         const id = getYoutubeId(link);
 
                         return (
-                          <div
-                            key={index}
-                            className="group cursor-pointer"
-                            onClick={() => window.open(link, '_blank')}
+                          <a
+                            key={link}
+                            href={link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="media-card group block min-w-0"
+                            aria-label={`Watch video ${index + 1} on YouTube`}
                           >
-                            <div className="relative overflow-hidden rounded-lg border border-[#e8c56a]/40">
-                              <img
-                                src={`https://img.youtube.com/vi/${id}/hqdefault.jpg`}
-                                alt="YouTube thumbnail"
-                                className="aspect-video w-full object-cover transition duration-500 group-hover:scale-105"
-                              />
+                            <div className="relative aspect-video overflow-hidden rounded-md border border-[#e8c56a]/40 bg-[#17170f]">
+                              {id && (
+                                <img
+                                  src={`https://img.youtube.com/vi/${id}/hqdefault.jpg`}
+                                  alt={`Video ${index + 1} thumbnail`}
+                                  loading="lazy"
+                                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                />
+                              )}
 
-                              <div className="absolute inset-0 flex items-center justify-center bg-black/25 opacity-0 transition group-hover:opacity-100">
-                                <div className="rounded-full bg-[#e8c56a] p-4 text-black">
+                              <div className="absolute inset-0 flex items-center justify-center bg-black/20 transition-colors duration-300 group-hover:bg-black/40">
+                                <div className="flex h-14 w-14 items-center justify-center rounded-full bg-[#e8c56a] text-xl text-black shadow-lg transition-transform duration-300 group-hover:scale-110">
                                   ▶
                                 </div>
                               </div>
 
-                              <div className="absolute bottom-2 left-2 bg-black/70 px-2 py-1 text-xs text-[#e8c56a]">
-                                WATCH
+                              <div className="absolute top-2 left-2 rounded-sm bg-black/75 px-3 py-1 text-[10px] tracking-widest text-[#e8c56a]">
+                                VIDEO {String(index + 1).padStart(2, '0')}
+                              </div>
+
+                              <div className="absolute right-2 bottom-2 rounded-sm bg-black/75 px-2 py-1 text-[10px] tracking-widest text-white">
+                                YOUTUBE
                               </div>
                             </div>
-                          </div>
+
+                            <div className="mt-3 flex items-center justify-between gap-3">
+                              <p className="text-sm font-bold tracking-wider text-white transition-colors group-hover:text-[#e8c56a]">
+                                VIDEO {String(index + 1).padStart(2, '0')}
+                              </p>
+
+                              <span className="text-xs tracking-widest text-[#e8c56a]">
+                                WATCH VIDEO ↗
+                              </span>
+                            </div>
+                          </a>
                         );
                       })}
                     </div>
@@ -785,35 +974,34 @@ export default function Television() {
                 )}
 
                 {channels[channel].type === 'about' && (
-                  <div className="h-full w-full px-8 py-6 text-left">
-                    <h1 className="text-4xl tracking-[0.25em]">
+                  <div className="about-channel min-h-full w-full px-5 py-6 text-left md:px-8 md:py-8">
+                    <h1 className="text-3xl tracking-[0.25em] md:text-4xl">
                       {channels[channel].title}
                     </h1>
 
-                    <h2 className="text-[1.2rem] font-bold tracking-[0.3em] text-[#e8c56a]">
+                    <h2 className="mt-2 text-sm font-bold tracking-[0.2em] text-[#e8c56a] md:text-base md:tracking-[0.3em]">
                       {channels[channel].description}
                     </h2>
 
-                    <div className="mt-8 flex flex-col gap-8">
-                      {channels[channel].sections?.map((section, index) => (
-                        <section key={index}>
-                          <h3 className="mb-3 border-l-4 border-[#e8c56a] pl-3 text-xl font-bold tracking-[0.2em] text-[#e8c56a]">
+                    <div className="mt-8 flex flex-col gap-9">
+                      {channels[channel].sections?.map((section) => (
+                        <section key={section.title}>
+                          <h3 className="mb-4 border-l-4 border-[#e8c56a] pl-3 text-base font-bold tracking-[0.15em] text-[#e8c56a] md:text-xl md:tracking-[0.2em]">
                             {section.title}
                           </h3>
 
                           {section.content && (
-                            <p className="leading-7 text-gray-200">
+                            <p className="max-w-4xl text-sm leading-7 text-gray-200 md:text-base">
                               {section.content}
                             </p>
                           )}
 
-                          {/* Bullet List */}
                           {section.list && (
-                            <div className="mt-2 flex flex-wrap gap-3">
-                              {section.list.map((item, i) => (
+                            <div className="mt-3 flex flex-wrap gap-2">
+                              {section.list.map((item) => (
                                 <span
-                                  key={i}
-                                  className="rounded border border-[#e8c56a]/40 bg-black/30 px-3 py-1 text-sm text-[#ddd]"
+                                  key={item}
+                                  className="rounded border border-[#e8c56a]/30 bg-black/30 px-3 py-1.5 text-xs leading-relaxed text-gray-200 transition-colors hover:border-[#e8c56a]/70 hover:text-[#e8c56a] md:text-sm"
                                 >
                                   {item}
                                 </span>
@@ -821,26 +1009,25 @@ export default function Television() {
                             </div>
                           )}
 
-                          {/* Timeline */}
                           {section.timeline && (
-                            <div className="mt-3 flex flex-col gap-3">
-                              {section.timeline.map((item, i) => (
+                            <div className="mt-3 flex flex-col gap-4">
+                              {section.timeline.map((item) => (
                                 <div
-                                  key={i}
-                                  className="flex border-l-2 border-[#e8c56a]/40 pl-4"
+                                  key={`${item.year}-${item.title}`}
+                                  className="flex flex-col gap-1 border-l-2 border-[#e8c56a]/40 pl-4 sm:flex-row sm:gap-5"
                                 >
-                                  <div className="w-32 font-mono text-[#e8c56a]">
+                                  <div className="shrink-0 font-mono text-sm text-[#e8c56a] sm:w-32">
                                     {item.year}
                                   </div>
 
-                                  <div>
-                                    <p className="font-semibold text-white">
+                                  <div className="min-w-0">
+                                    <p className="leading-relaxed font-semibold text-white">
                                       {item.title}
                                     </p>
 
-                                    {(item.place || item.place) && (
-                                      <p className="text-sm text-gray-400">
-                                        {item.place ?? item.place}
+                                    {item.place && (
+                                      <p className="mt-1 text-sm leading-relaxed text-gray-400">
+                                        {item.place}
                                       </p>
                                     )}
                                   </div>
@@ -855,58 +1042,67 @@ export default function Television() {
                 )}
 
                 {channels[channel].type === 'contact' && (
-                  <div className="flex h-full w-full flex-col px-8 py-6">
+                  <div className="flex h-full w-full flex-col px-6 py-6 md:px-8">
                     <h1 className="text-4xl tracking-[0.25em]">
                       {channels[channel].title}
                     </h1>
 
-                    <h2 className="text-[1.2rem] font-bold tracking-[0.3em] text-[#e8c56a]">
+                    <h2 className="mt-2 text-sm font-bold tracking-[0.25em] text-[#e8c56a] md:text-lg">
                       {channels[channel].description}
                     </h2>
 
-                    <div className="mt-10 flex flex-col gap-5">
+                    <p className="mt-5 max-w-2xl text-sm leading-7 text-white/75">
+                      Have a project in mind, an interesting opportunity, or
+                      simply want to connect? I'd be happy to hear from you.
+                    </p>
+
+                    <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
                       <a
                         href={`mailto:${channels[channel].contact?.email}`}
-                        className="flex items-center gap-4 rounded-lg border border-[#e8c56a]/30 bg-black/20 px-5 py-4 transition hover:border-[#e8c56a]"
+                        className="flex min-w-0 items-center gap-4 rounded-lg border border-[#e8c56a]/30 bg-black/20 px-4 py-4 transition duration-300 hover:border-[#e8c56a] hover:bg-[#e8c56a]/10"
                       >
-                        <FaEnvelope className="text-2xl text-[#e8c56a]" />
-                        <div>
+                        <FaEnvelope className="shrink-0 text-2xl text-[#e8c56a]" />
+                        <div className="min-w-0">
                           <p className="text-xs tracking-[0.2em] text-[#c5b57d]">
                             EMAIL
                           </p>
-                          <p className="text-lg">
+                          <p className="text-sm break-all text-white md:text-base">
                             {channels[channel].contact?.email}
                           </p>
                         </div>
                       </a>
 
-                      <a
-                        href={`tel:${channels[channel].contact?.phone}`}
-                        className="flex items-center gap-4 rounded-lg border border-[#e8c56a]/30 bg-black/20 px-5 py-4 transition hover:border-[#e8c56a]"
-                      >
-                        <FaPhone className="text-2xl text-[#e8c56a]" />
-                        <div>
-                          <p className="text-xs tracking-[0.2em] text-[#c5b57d]">
-                            PHONE
-                          </p>
-                          <p className="text-lg">
-                            {channels[channel].contact?.phone}
-                          </p>
-                        </div>
-                      </a>
+                      {channels[channel].contact?.phone && (
+                        <a
+                          href={`tel:${channels[channel].contact.phone}`}
+                          className="flex min-w-0 items-center gap-4 rounded-lg border border-[#e8c56a]/30 bg-black/20 px-4 py-4 transition duration-300 hover:border-[#e8c56a] hover:bg-[#e8c56a]/10"
+                        >
+                          <FaPhone className="shrink-0 text-2xl text-[#e8c56a]" />
+                          <div className="min-w-0">
+                            <p className="text-xs tracking-[0.2em] text-[#c5b57d]">
+                              PHONE
+                            </p>
+                            <p className="text-sm text-white md:text-base">
+                              {channels[channel].contact.phone}
+                            </p>
+                          </div>
+                        </a>
+                      )}
 
                       <a
                         href={channels[channel].contact?.instagram}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center gap-4 rounded-lg border border-[#e8c56a]/30 bg-black/20 px-5 py-4 transition hover:border-[#e8c56a]"
+                        className="flex min-w-0 items-center gap-4 rounded-lg border border-[#e8c56a]/30 bg-black/20 px-4 py-4 transition duration-300 hover:border-[#e8c56a] hover:bg-[#e8c56a]/10"
                       >
-                        <FaInstagram className="text-2xl text-[#e8c56a]" />
-                        <div>
+                        <FaInstagram className="shrink-0 text-2xl text-[#e8c56a]" />
+                        <div className="min-w-0">
                           <p className="text-xs tracking-[0.2em] text-[#c5b57d]">
                             INSTAGRAM
                           </p>
-                          <p className="text-lg">@theartworklabs</p>
+                          <p className="text-sm text-white md:text-base">
+                            @ujwalrajeev
+                          </p>
                         </div>
                       </a>
 
@@ -914,27 +1110,30 @@ export default function Television() {
                         href={channels[channel].contact?.github}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center gap-4 rounded-lg border border-[#e8c56a]/30 bg-black/20 px-5 py-4 transition hover:border-[#e8c56a]"
+                        className="flex min-w-0 items-center gap-4 rounded-lg border border-[#e8c56a]/30 bg-black/20 px-4 py-4 transition duration-300 hover:border-[#e8c56a] hover:bg-[#e8c56a]/10"
                       >
-                        <FaGithub className="text-2xl text-[#e8c56a]" />
-                        <div>
+                        <FaGithub className="shrink-0 text-2xl text-[#e8c56a]" />
+                        <div className="min-w-0">
                           <p className="text-xs tracking-[0.2em] text-[#c5b57d]">
                             GITHUB
                           </p>
-                          <p className="text-lg">github.com/ujwalrajeev</p>
+                          <p className="text-sm text-white md:text-base">
+                            github.com/ujwalrajeev
+                          </p>
                         </div>
                       </a>
+                    </div>
 
-                      <div className="mt-4 border-t border-[#e8c56a]/20 pt-5 text-center">
-                        <FaMapMarkerAlt className="mx-auto mb-2 text-xl text-[#e8c56a]" />
-                        <p className="text-[#ddd]">
-                          {channels[channel].contact?.location}
-                        </p>
+                    <div className="mt-8 border-t border-[#e8c56a]/20 pt-6 text-center">
+                      <FaMapMarkerAlt className="mx-auto mb-3 text-xl text-[#e8c56a]" />
 
-                        <p className="mt-3 text-sm tracking-[0.15em] text-[#e8c56a]">
-                          {channels[channel].contact?.availability}
-                        </p>
-                      </div>
+                      <p className="text-sm tracking-wider text-white">
+                        {channels[channel].contact?.location}
+                      </p>
+
+                      <p className="mt-4 text-xs leading-6 tracking-[0.12em] text-[#e8c56a]">
+                        {channels[channel].contact?.availability}
+                      </p>
                     </div>
                   </div>
                 )}
@@ -1077,7 +1276,7 @@ export default function Television() {
             </button>
           </div>
 
-          <div className="relative mt-3 w-fit rotate-[-2deg] rounded-sm border border-[#b5a477] bg-[#d8c89a] px-5 py-3 text-center text-[#4b4030] shadow-[2px_4px_8px_rgba(0,0,0,0.6)] before:pointer-events-none before:absolute before:inset-0 before:rounded-sm before:bg-gradient-to-br before:from-white/40 before:via-transparent before:to-black/10">
+          {/* <div className="relative mt-3 w-fit rotate-[-2deg] rounded-sm border border-[#b5a477] bg-[#d8c89a] px-5 py-3 text-center text-[#4b4030] shadow-[2px_4px_8px_rgba(0,0,0,0.6)] before:pointer-events-none before:absolute before:inset-0 before:rounded-sm before:bg-gradient-to-br before:from-white/40 before:via-transparent before:to-black/10">
             <div className="relative z-10">
               <p className="mt-1 text-[9px] font-bold tracking-[0.2em]">
                 UJWAL RAJEEV • 2026
@@ -1093,7 +1292,7 @@ export default function Television() {
                 TRY BUTTONS AND ARROW KEYS)
               </p>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </div>

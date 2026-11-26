@@ -128,15 +128,35 @@
 .screen-content {
   height: 100%;
   min-height: 0;
+  width: 100%;
   overflow-y: auto;
+  overflow-x: hidden;
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
   padding: 60px;
   display: flex;
   flex-direction: column;
   align-items: center;
+
   color: white;
   animation: screenPulse 5s infinite alternate;
 }
 
+.screen-content::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbars in all nested content */
+.screen-content * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.screen-content *::-webkit-scrollbar {
+  display: none;
+}
 .screen-content h1 {
   font-size: 48px;
   letter-spacing: 0.3em;
@@ -397,6 +417,59 @@
   background: #e8c56a;
   color: #111;
   cursor: pointer;
+}
+
+/* ------------------------------------ Game Portfolio ------------------------------------ */
+
+.game-channel {
+  overflow-x: hidden;
+}
+
+.game-card {
+  width: 100%;
+  min-width: 0;
+}
+
+.game-image-container {
+  aspect-ratio: 16 / 10;
+  background: #17170f;
+}
+
+.game-image-container img {
+  display: block;
+  object-position: center;
+}
+
+@media (max-width: 768px) {
+  .game-channel {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .game-channel h1 {
+    font-size: 1.8rem;
+    letter-spacing: 0.15em;
+  }
+
+  .game-channel h2 {
+    font-size: 1rem;
+    letter-spacing: 0.2em;
+  }
+
+  .game-channel h3 {
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+  }
+
+  .game-card {
+    gap: 14px;
+    padding-bottom: 24px;
+  }
+
+  .game-image-container {
+    width: 100%;
+    max-width: 100%;
+  }
 }
 
 /* ------------------------------------ Responsive Design ------------------------------------ */
